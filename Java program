@@ -1,0 +1,34 @@
+// Interfaces for the behaviors
+interface Refuelable {
+    void refuel();
+}
+
+interface Rechargeable {
+    void recharge();
+}
+
+// Concrete classes implementing the interfaces
+class GasolineEngine implements Refuelable {
+    @Override
+    public void refuel() {
+        System.out.println("Refueling the gasoline engine with fuel.");
+    }
+}
+
+class ElectricMotor implements Rechargeable {
+    @Override
+    public void recharge() {
+        System.out.println("Recharging the electric motor with electricity.");
+    }
+}
+
+// Main class
+public class Main {
+    public static void main(String[] args) {
+        GasolineEngine engine = new GasolineEngine();
+        ElectricMotor motor = new ElectricMotor();
+
+        engine.refuel();
+        motor.recharge();
+    }
+}
